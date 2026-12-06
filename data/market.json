@@ -1,6 +1,6 @@
 {
-  "asOf": "5 Dec 2026",
-  "updatedAt": "2026-12-05T08:11:19.264432Z",
+  "asOf": "6 Dec 2026",
+  "updatedAt": "2026-12-06T07:56:09.435406Z",
   "source": "github-actions-daily",
   "brent": 91.63,
   "wti": 83.15,
@@ -19,13 +19,13 @@
     {
       "code": "H100EY",
       "use": "TQ / film",
-      "px": 142.72,
+      "px": 142.41,
       "d": 5.0
     },
     {
       "code": "H110MA",
       "use": "Injection",
-      "px": 137.29,
+      "px": 136.98,
       "d": 5.0
     },
     {
@@ -42,7 +42,6 @@
     }
   ],
   "histDates": [
-    "21 Nov 2026",
     "22 Nov 2026",
     "23 Nov 2026",
     "24 Nov 2026",
@@ -55,10 +54,10 @@
     "1 Dec 2026",
     "2 Dec 2026",
     "4 Dec 2026",
-    "5 Dec 2026"
+    "5 Dec 2026",
+    "6 Dec 2026"
   ],
   "histPP": [
-    136.82,
     136.82,
     136.64,
     135.6,
@@ -71,10 +70,10 @@
     137.55,
     137.99,
     137.0,
+    137.46,
     137.46
   ],
   "histBrent": [
-    89.95,
     89.95,
     89.47,
     86.75,
@@ -87,11 +86,12 @@
     91.87,
     93.02,
     90.42,
+    91.63,
     91.63
   ],
   "feedMoves": [
     -6.8,
-    -8.1,
+    -8.5,
     -5.8,
     -3.7,
     -5.6
@@ -164,7 +164,7 @@
     }
   ],
   "polymerupdate": {
-    "synced": "5 Dec 2026 \u00b7 daily Actions refresh (headlines last curated snapshot)",
+    "synced": "6 Dec 2026 \u00b7 daily Actions refresh (headlines last curated snapshot)",
     "top": [
       {
         "when": "26 Jul 09:10",
