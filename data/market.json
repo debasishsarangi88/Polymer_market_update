@@ -1,31 +1,31 @@
 {
-  "asOf": "27 Dec 2026",
-  "updatedAt": "2026-12-27T06:13:53.337644Z",
+  "asOf": "28 Dec 2026",
+  "updatedAt": "2026-12-28T07:08:33.978445Z",
   "source": "github-actions-daily",
-  "brent": 87.94,
-  "wti": 80.63,
-  "naphtha": 745.5,
-  "propylene": 958,
-  "indiaBasket": 93.66,
+  "brent": 88.48,
+  "wti": 81.2,
+  "naphtha": 749.33,
+  "propylene": 961,
+  "indiaBasket": 94.22,
   "usdInr": 83.6,
-  "h030sg": 136.06,
+  "h030sg": 136.26,
   "grades": [
     {
       "code": "H030SG",
       "use": "PP raffia",
-      "px": 136.06,
+      "px": 136.26,
       "d": 5.0
     },
     {
       "code": "H100EY",
       "use": "TQ / film",
-      "px": 131.24,
+      "px": 130.75,
       "d": 5.0
     },
     {
       "code": "H110MA",
       "use": "Injection",
-      "px": 125.81,
+      "px": 125.32,
       "d": 5.0
     },
     {
@@ -42,7 +42,6 @@
     }
   ],
   "histDates": [
-    "13 Dec 2026",
     "14 Dec 2026",
     "15 Dec 2026",
     "17 Dec 2026",
@@ -55,10 +54,10 @@
     "24 Dec 2026",
     "25 Dec 2026",
     "26 Dec 2026",
-    "27 Dec 2026"
+    "27 Dec 2026",
+    "28 Dec 2026"
   ],
   "histPP": [
-    134.19,
     134.99,
     133.74,
     135.48,
@@ -71,10 +70,10 @@
     135.9,
     136.16,
     136.16,
-    136.06
+    136.06,
+    136.26
   ],
   "histBrent": [
-    83.04,
     85.14,
     81.84,
     86.42,
@@ -87,14 +86,15 @@
     87.54,
     88.22,
     88.22,
-    87.94
+    87.94,
+    88.48
   ],
   "feedMoves": [
-    -7.9,
-    -2.9,
-    -6.7,
-    -4.3,
-    -9.4
+    -7.5,
+    -1.5,
+    -6.4,
+    -4.1,
+    -8.8
   ],
   "baselines": {
     "h030sg": 139.53,
@@ -164,7 +164,7 @@
     }
   ],
   "polymerupdate": {
-    "synced": "27 Dec 2026 \u00b7 daily Actions refresh (headlines last curated snapshot)",
+    "synced": "28 Dec 2026 \u00b7 daily Actions refresh (headlines last curated snapshot)",
     "top": [
       {
         "when": "26 Jul 09:10",
